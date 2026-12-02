@@ -43,18 +43,6 @@
 
 ---
 
-<!-- GITHUB STATS -->
-<h2 align="center">📊 GITHUB STATISTICS</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sikeeraa&theme=midnight-purple&show_icons=true&hide_border=true" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sikeeraa&layout=compact&theme=midnight-purple&hide_border=true" height="180" />
-</p>
-
----
 
 <!-- PROJECTS -->
 <h2 align="center">📁 FEATURED PROJECTS</h2>
