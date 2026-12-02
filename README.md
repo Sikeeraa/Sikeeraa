@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**Sikeeraa/Sikeeraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">SIKEERAA</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>SOFTWARE ENGINEERING STUDENT</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=B794F4&center=true&vCenter=true&width=550&lines=Building.+Learning.+Exploring." />
+</p>
+
+<br>
+
+<p align="center">
+  SOFTWARE ENGINEERING &nbsp; • &nbsp; DEVELOPMENT &nbsp; • &nbsp; TECHNOLOGY
+</p>
+
+---
+
+## 01 / ABOUT ME
+
+```text
+Name       : Sikeeraa
+Education  : Software Engineering
+Focus      : Software Development
+Status     : Always Learning
+```
+
+---
+
+## 02 / CURRENTLY
+
+- Studying Software Engineering
+- Learning and developing new projects
+- Improving my programming skills
+- Exploring new technologies
