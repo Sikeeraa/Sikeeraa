@@ -1,3 +1,4 @@
+
 <!-- HEADER -->
 <h1 align="center">SIKEERAA</h1>
 
@@ -46,8 +47,11 @@
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sikeeraa&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sikeeraa&layout=compact&theme=midnight-purple&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sikeeraa&theme=midnight-purple&show_icons=true&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sikeeraa&layout=compact&theme=midnight-purple&hide_border=true" height="180" />
 </p>
 
 ---
